@@ -1,0 +1,328 @@
+<header>
+    <a class="logo" href="javascript:void(0)" (click)="scrollToSection('home')">
+        MARYAM<span>.DEV</span>
+    </a>
+
+    <button class="menu-toggle" type="button" [class.open]="menuOpen" [attr.aria-expanded]="menuOpen"
+        aria-label="Apri o chiudi il menu" (click)="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav [class.open]="menuOpen">
+        <a href="javascript:void(0)" (click)="scrollToSection('about')">
+            Chi sono
+        </a>
+        <a href="javascript:void(0)" (click)="scrollToSection('skills')">
+            Competenze
+        </a>
+        <a href="javascript:void(0)" (click)="scrollToSection('experience')">
+            Esperienza
+        </a>
+        <a href="javascript:void(0)" (click)="scrollToSection('projects')">
+            Progetti
+        </a>
+        <a href="javascript:void(0)" (click)="scrollToSection('contact')">
+            Contatti ↗
+        </a>
+    </nav>
+</header>
+
+
+<main>
+    <section class="hero wrap" id="home">
+
+        <div>
+            <p class="eyebrow">● JUNIOR SOFTWARE DEVELOPER</p>
+
+            <h1>Ciao, sono<br><span>Maryam Mukhtar.</span></h1>
+
+            <h2>
+                Sviluppo applicazioni web,
+                dal frontend al backend.
+            </h2>
+
+            <p class="muted">
+                Sono una Junior Software Developer con esperienza
+                nello sviluppo di applicazioni web e software.
+                Lavoro con tecnologie frontend come Angular e
+                TypeScript e tecnologie backend come C# e .NET,
+                occupandomi anche della gestione e dell'integrazione
+                dei dati.
+            </p>
+
+            <div class="actions">
+                <a class="btn" href="javascript:void(0)" (click)="scrollToSection('projects')">
+                    Scopri i progetti ↘
+                </a>
+
+                <a class="btn ghost" href="javascript:void(0)" (click)="scrollToSection('contact')">
+                    Contattami
+                </a>
+            </div>
+
+            <p class="stack">
+                FRONTEND · BACKEND · CLOUD · DEVOPS
+            </p>
+        </div>
+
+        <div class="code">
+            <small>●　●　●</small>
+
+            <pre><b>const</b> developer = {{ '{' }}
+  name: <em>'Maryam Mukhtar'</em>,
+  role: <em>'Junior Software Developer'</em>,
+  frontend: <em>'Angular / TypeScript'</em>,
+  backend: <em>'C# / .NET'</em>,
+  cloud: <em>'Microsoft Azure'</em>,
+  devops: <em>'Azure DevOps'</em>
+{{ '}' }};</pre>
+
+            <span class="float">✦ Creative mindset</span>
+        </div>
+    </section>
+
+
+    <section class="section wrap" id="about">
+        <label>01 / CHI SONO</label>
+
+        <div>
+            <p class="eyebrow">IL MIO PERCORSO</p>
+
+            <h2>
+                La tecnologia è il mio percorso.<br>
+                <span>La crescita è il mio obiettivo.</span>
+            </h2>
+
+            <p class="muted">
+                Mi chiamo Maryam Mukhtar e sono una Junior Software Developer.
+                Il mio interesse per il mondo IT nasce dalla curiosità di capire
+                come funzionano le applicazioni e da come le idee possano
+                trasformarsi in soluzioni digitali concrete.
+            </p>
+
+            <p class="muted">
+                Ho intrapreso un percorso di formazione in Cloud Development
+                presso ITS INCOM Academy, dove ho acquisito competenze nello
+                sviluppo software e nelle tecnologie cloud.
+            </p>
+
+            <p class="muted">
+                Successivamente ho avuto l'opportunità di mettere in pratica
+                ciò che ho imparato attraverso esperienze professionali,
+                lavorando su applicazioni web e confrontandomi con attività
+                di sviluppo frontend e backend.
+            </p>
+
+            <p class="muted">
+                Mi piace affrontare nuove sfide, imparare tecnologie diverse
+                e migliorare continuamente il modo in cui scrivo codice
+                e realizzo applicazioni.
+            </p>
+
+            <p class="muted">
+                <strong>
+                    Il mio obiettivo è continuare a crescere come Software
+                    Developer, contribuendo alla realizzazione di progetti
+                    utili, funzionali e ben strutturati.
+                </strong>
+            </p>
+        </div>
+    </section>
+
+
+    <section class="section wrap" id="skills">
+        <label>02 / COMPETENZE</label>
+        <div>
+            <p class="eyebrow">TECNOLOGIE E STRUMENTI</p>
+            <h2>Il mio <span>toolkit.</span></h2>
+            <p class="muted">Tecnologie con cui ho studiato e lavorato.</p>
+
+            <div class="skills-grid">
+                @for (group of skillGroups; track group.title) {
+                <article class="skill-card">
+                    <h3>{{ group.title }}</h3>
+
+                    <p class="muted">{{ group.description }}</p>
+
+                    <div class="skill-tags">
+                        @for (technology of group.technologies; track technology) {
+                        <span>{{ technology }}</span>
+                        }
+                    </div>
+                </article>
+                }
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="section wrap" id="experience">
+        <label>03 / ESPERIENZA</label>
+
+        <div class="experience-content">
+            <p class="eyebrow">IL MIO PERCORSO</p>
+            <h2>Esperienza <span>in crescita.</span></h2>
+
+            <article class="job">
+                <div class="job-header">
+                    <small>GEN 2026 — DIC 2026</small>
+                    <span class="job-status">In corso</span>
+                </div>
+
+                <h3>Software Developer Intern</h3>
+                <b>TethaSolutions IT Services · Busto Arsizio</b>
+
+                <p class="muted">
+                    Sviluppo e manutenzione di applicazioni web in ambiente aziendale,
+                    con particolare attenzione alla realizzazione di interfacce,
+                    all'organizzazione del codice e all'integrazione con i servizi backend.
+                </p>
+
+                <ul class="job-details">
+                    <li>Sviluppo di componenti, servizi e modelli con Angular e TypeScript.</li>
+                    <li>Gestione del routing, chiamate HTTP.</li>
+                    <li>Realizzazione di interfacce dinamiche e responsive con SCSS e Kendo UI.</li>
+                    <li>Integrazione con API REST e gestione di operazioni CRUD.</li>
+                    <li>Utilizzo di SQL Server per query e viste.</li>
+                </ul>
+
+                <div class="job-tags">
+                    <span>Angular</span>
+                    <span>TypeScript</span>
+                    <span>Kendo UI</span>
+                    <span>SCSS</span>
+                    <span>REST API</span>
+                    <span>SQL Server</span>
+                </div>
+            </article>
+
+            <article class="job">
+                <div class="job-header">
+                    <small>GIU 2025 — LUG 2025</small>
+                </div>
+
+                <h3>Software Developer Intern</h3>
+                <b>Reti S.p.A. · Busto Arsizio</b>
+
+                <p class="muted">
+                    Esperienza formativa in un contesto di sviluppo software,
+                    con attività di programmazione e approfondimento delle
+                    pratiche di sviluppo in ambiente .NET.
+                </p>
+
+                <ul class="job-details">
+                    <li>Sviluppo di funzionalità applicative con C# e .NET 8.</li>
+                    <li>Revisione e ottimizzazione del codice.</li>
+                    <li>Approfondimento dell'architettura e dell'organizzazione del software.</li>
+                </ul>
+
+                <div class="job-tags">
+                    <span>C#</span>
+                    <span>.NET 8</span>
+                    <span>Code Review</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+
+
+    <section class="section wrap" id="projects">
+        <label>04 / PROGETTI</label>
+
+        <div class="projects-content">
+
+            <p class="eyebrow">IL MIO LAVORO</p>
+            <h2>Progetti <span>realizzati.</span></h2>
+
+            <p class="muted projects-intro">
+                Progetti sviluppati durante il mio percorso professionale,
+                attraverso i quali metto in pratica competenze frontend,
+                backend e sviluppo di applicazioni web.
+            </p>
+
+            <div class="projects-grid">
+
+                @for (project of projects; track project.slug) {
+                <article class="project-card">
+
+                    <a class="project-card-image" [routerLink]="['/projects', project.slug]"
+                        [attr.aria-label]="'Scopri il progetto ' + project.title">
+                        <img [src]="project.image" [alt]="project.title">
+                        <span class="preview-label">PROJECT {{ project.number }}</span>
+                    </a>
+
+                    <div class="project-card-info">
+
+                        <div class="project-meta">
+                            <span>{{ project.type }}</span>
+                            <span>{{ project.year }}</span>
+                        </div>
+
+                        <h3>{{ project.title }}</h3>
+
+                        <p class="muted">{{ project.description }}</p>
+
+                        <div class="project-tags">
+                            @for (tag of project.tags; track tag) {
+                            <span>{{ tag }}</span>
+                            }
+                        </div>
+
+                        <a class="btn project-link" [routerLink]="['/projects', project.slug]">
+                            Scopri il progetto ↗
+                        </a>
+
+                    </div>
+                </article>
+                }
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section wrap" id="contact">
+        <label>05 / CONTATTI</label>
+
+        <div class="contact-content">
+            <p class="eyebrow">ENTRIAMO IN CONTATTO</p>
+
+            <h2>
+                Hai un progetto<br>
+                <span>in mente?</span>
+            </h2>
+
+            <p class="muted">
+                Sono interessata a nuove opportunità professionali e collaborazioni
+                nell'ambito dello sviluppo software.
+                Se vuoi conoscere meglio il mio percorso o parlare di un progetto,
+                sarò felice di sentirti.
+            </p>
+
+            <a class="btn" href="mailto:mukhtarmaryam93@gmail.com">
+                Scrivimi una email ↗
+            </a>
+
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/maryam-mukhtar-481a15333" target="_blank"
+                    rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+                <!-- <a href="INSERISCI-GITHUB" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a> -->
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <a class="logo" href="#home">MARYAM<span>.DEV</span></a>
+    <small>Progettato e sviluppato con Angular · © 2026</small>
+    <a href="#home">Torna su ↑</a>
+</footer>
