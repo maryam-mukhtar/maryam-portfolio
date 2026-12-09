@@ -123,7 +123,45 @@ export class ProjectDetailsComponent {
                     alt: 'Interfaccia del sistema di gestione magazzino'
                 }
             ]
+        },
+
+        messaging: {
+            number: '03',
+            title: 'Sistema di Messaggistica',
+            type: 'WEB APPLICATION FEATURE',
+            year: '2026',
+
+            description:
+                'Un sistema di messaggistica integrato in una piattaforma gestionale, progettato per facilitare le comunicazioni tra amministrazione e inquilini e gestire le risposte alle segnalazioni di manutenzione.',
+
+            contribution:
+                'Ho lavorato allo sviluppo della funzionalità, realizzando l’interfaccia di conversazione con Angular e integrando il frontend con i servizi backend sviluppati in .NET per l’invio e il recupero dei messaggi.',
+
+            features: [
+                'Visualizzazione dello storico delle conversazioni.',
+                'Invio di risposte associate alle segnalazioni.',
+                'Distinzione visiva tra messaggi dell’inquilino e dell’amministrazione.',
+                'Visualizzazione di date e orari dei messaggi.',
+                'Aggiornamento automatico della conversazione dopo l’invio di un messaggio.',
+                'Integrazione con API REST per la gestione dei messaggi.'
+            ],
+
+            technologies: [
+                'Angular',
+                'TypeScript',
+                'C#',
+                '.NET',
+                'REST API'
+            ],
+
+            images: [
+                {
+                    src: '/assets/images/message-chat.png',
+                    alt: 'Sistema di messaggistica per la gestione delle segnalazioni'
+                }
+            ]
         }
+
     };
 
     constructor(private route: ActivatedRoute) {

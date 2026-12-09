@@ -89,7 +89,18 @@ export class HomeComponent {
             description: 'Modulo per la gestione digitale del magazzino, con visualizzazione delle ubicazioni, ricerca prodotti e gestione delle movimentazioni.',
             image: 'assets/images/warehouse-1.png',
             tags: ['Angular', 'Kendo UI', 'C#', '.NET', 'SQL Server']
+        },
+        {
+            slug: 'messaging',
+            number: '03',
+            title: 'Sistema di Messaggistica',
+            type: 'Web Application Feature',
+            year: '2026',
+            description: 'Funzionalità di messaggistica per gestire le comunicazioni tra amministrazione e inquilini all’interno di un gestionale.',
+            image: 'assets/images/message-chat.png',
+            tags: ['Angular', 'TypeScript', 'C#', '.NET', 'REST API']
         }
+
     ];
 
     scrollToSection(sectionId: string): void {
